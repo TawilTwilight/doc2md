@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# 真实语料基线：含用户文档正文与路径，不入库
+baseline/
+corpus/
+
+# 项目文档
+/docs/
+
+# IDE
+.idea/
+*.iml
+.kotlin/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
